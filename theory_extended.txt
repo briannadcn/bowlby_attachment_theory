@@ -1,0 +1,46 @@
+
+dag {
+natural_selection -> innate_attachment_responses
+innate_attachment_responses -> crying
+innate_attachment_responses -> smiling
+innate_attachment_responses -> sucking
+innate_attachment_responses -> clinging
+innate_attachment_responses -> following
+
+crying -> maternal_responsiveness
+smiling -> maternal_responsiveness
+clinging -> maternal_responsiveness
+following -> maternal_responsiveness
+
+crying -> paternal_responsiveness
+smiling -> paternal_responsiveness
+clinging -> paternal_responsiveness
+following -> paternal_responsiveness
+
+physiological_needs -> maternal_caregiving
+physiological_needs -> paternal_caregiving
+
+maternal_responsiveness -> maternal_caregiving
+paternal_responsiveness -> paternal_caregiving
+
+maternal_caregiving -> mother_child_attachment
+paternal_caregiving -> father_child_attachment
+
+sucking -> attachment_behaviour
+clinging -> attachment_behaviour
+following -> attachment_behaviour
+crying -> attachment_behaviour
+smiling -> attachment_behaviour
+
+attachment_behaviour -> mother_child_attachment
+attachment_behaviour -> father_child_attachment
+
+attachment_behaviour -> proximity_seeking
+proximity_seeking -> survival
+
+mother_child_attachment -> attachment_development
+father_child_attachment -> attachment_development
+
+mother_child_attachment -> emotional_development
+father_child_attachment -> emotional_development
+}

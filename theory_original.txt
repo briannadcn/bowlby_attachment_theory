@@ -1,0 +1,44 @@
+
+dag {
+physiological_needs -> interested_in
+physiological_needs -> attached
+source_of_gratification -> interested_in
+source_of_gratification -> attached
+source_of_gratification -> binding_mother_to_child
+source_of_gratification -> binding_to_mother
+baby_actions -> maternal_behavior
+single_mother_figure -> attachment_behavior
+no_differentiation -> initial_phase
+built_in_responses -> not_die
+proximity_to_mother -> not_die
+natural_selection -> baby_actions
+needed_object_provide -> cling_or_follow
+needed_object_provide -> mother_central_figure
+terminates_crying -> mother_focused_attachment
+sucking_bottle -> mother_focused_attachment
+cling_or_follow -> mother_focused_attachment
+development -> change
+psychic_organisation -> mother_central_figure
+early_developmental_phase -> baby_actions
+behaviour_patterns -> heredity
+cry -> maternal_behaviour
+smile -> maternal_behaviour
+social_releaser -> response
+species_specific_behaviour -> instinctive_behaviour
+balanced_repertoire -> survival
+balanced_repertoire -> species_ensured
+balanced_instincts -> not_die
+responses -> proximity_parent
+responses -> parental_activity
+smile -> emotional_experience
+laugh -> emotional_experience
+cry -> emotional_experience
+foreplay -> emotional_experience
+anger -> emotional_experience
+no_termination -> different_experiences
+no_termination -> tension
+no_termination -> unease
+no_termination -> anxiety
+response_another -> think_subject
+response_another -> speak_subject
+}
